@@ -3,9 +3,9 @@ class McpFactFinder < Formula
 
   desc "Semantic fact indexer over markdown knowledge bases with MCP server"
   homepage "https://github.com/bobmatnyc/mcp-fact-finder"
-  url "https://files.pythonhosted.org/packages/43/6c/b9bcb1acb4d940940b06a3e68ef379b09f36240f8d10ea75dbf204e0f3c1/mcp_fact_finder-0.1.2.tar.gz"
-  sha256 "b5571f36558d7caa90dbbfb28a3684f2035c45c19e19b4fbf0fb9e9fa90e054d"
-  version "0.1.2"
+  url "https://files.pythonhosted.org/packages/37/0b/856e595954516107d4ede20979b7d24f19afdc11a4a86fd8583760769deb/mcp_fact_finder-0.1.3.tar.gz"
+  sha256 "604ed0b15a3312477ef63315e53f590e149a67f79f3601fea5ed7a23cd4fde4b"
+  version "0.1.3"
   license "Elastic-2.0"
 
   depends_on "python@3.12"
